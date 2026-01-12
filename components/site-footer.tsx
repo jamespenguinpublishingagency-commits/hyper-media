@@ -31,14 +31,14 @@ export function SiteFooter() {
           </div>
           <div className="flex gap-3 mb-6">
             <Link
-              href="https://facebook.com"
+              href="https://www.facebook.com/profile.php?id=61582377231099"
               target="_blank"
               className="p-2 bg-blue-600 hover:bg-blue-700 rounded"
             >
               <FaFacebook className="w-5 h-5" />
             </Link>
             <Link
-              href="https://instagram.com"
+              href="https://www.instagram.com/hyperframemedia1/"
               target="_blank"
               className="p-2 bg-pink-600 hover:bg-pink-700 rounded"
             >

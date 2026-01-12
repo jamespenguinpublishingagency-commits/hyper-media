@@ -117,7 +117,7 @@ export function TestimonialsSection() {
 
         <div className="relative mt-12">
           <div className="overflow-hidden" ref={emblaRef}>
-            <div className="flex gap-6 items-stretch bg-slate-600">
+            <div className="flex gap-6 items-stretch ">
               {testimonials.map((testimonial, index) => (
                 <div
                   key={index}
