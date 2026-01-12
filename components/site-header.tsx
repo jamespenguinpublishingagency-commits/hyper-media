@@ -71,7 +71,7 @@ export function SiteHeader() {
               <Link
                 key={item.name}
                 href={item.href}
-                className="px-3 py-2 text-lg font-medium text-foreground hover:text-foreground transition-colors relative group"
+                className="px-3 py-2 text-lg font-bold text-foreground hover:text-foreground transition-colors relative group"
                 // onClick={(e) => {
                 //   e.preventDefault();
                 //   document.querySelector(item.href)?.scrollIntoView({
@@ -86,7 +86,7 @@ export function SiteHeader() {
             <motion.div variants={itemVariants}>
               <button
                 onClick={() => setOpen(true)}
-                className="inline-flex items-center gap-2 px-4 py-2 bg-yellow-500 text-black text-sm  font-semibold rounded-md hover:bg-yellow-600 transition"
+                className="inline-flex items-center gap-2 px-4 py-2 bg-yellow-500 text-black text-sm  font-bold rounded-md hover:bg-yellow-600 transition"
               >
                 Get a Quote
                 {/* <ArrowRight className="h-5 w-5" /> */}
