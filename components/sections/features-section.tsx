@@ -51,7 +51,7 @@ export function FeaturesSection() {
   ];
 
   return (
-    <section className=" bg-muted/30  py-20 px-4 w-full">
+    <section className="bg-muted/30  py-20 px-4 w-full">
       <div className="max-w-6xl mx-auto">
         {/* Heading */}
         <h2 className="text-white text-4xl font-bold text-center mb-4">
@@ -87,9 +87,115 @@ export function FeaturesSection() {
           </Link>
         </div>
       </div>
-      <div className="relative container mx-auto  w-full h-[80vh] mt-14 rounded-lg overflow-hidden">
-        <Image src={"./brands.png"} alt="brands" fill />
+      <h3 className="mt-20 text-white text-4xl font-bold text-center mb-4">
+        Editorial platforms with a 100% publication guarantee.
+      </h3>
+
+      <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 max-w-6xl mx-auto ">
+        {data.map((item, index) => (
+          <div className="flex flex-col items-center">
+            <a
+              href={item.link}
+              target="_blank"
+              key={index}
+              className="relative w-full h-16 mt-14 rounded overflow-hidden bg-slate-50 border border-gray-200/30 p-6"
+            >
+              <Image
+                src={item.image}
+                alt="brands"
+                fill
+                className="object-contain"
+              />
+            </a>
+            <p className="text-center bg-gray-200/30 w-full text-sm ">
+              {item.label}
+            </p>
+          </div>
+        ))}
       </div>
     </section>
   );
 }
+
+const data = [
+  {
+    image: "./c/c-1.jpeg",
+    label: "Fast Company",
+    link: "https://www.fastcompany.com/",
+  },
+  {
+    image: "./c/c-2.jpeg",
+    label: "Forbes",
+    link: "https://www.forbes.com/",
+  },
+  {
+    image: "./c/c-3.jpeg",
+    label: "Business Insider",
+    link: "https://www.businessinsider.com/",
+  },
+  {
+    image: "./c/c-4.webp",
+    link: "https://www.entrepreneur.com/",
+    label: "Entrepreneur",
+  },
+  {
+    image: "./c/c-5.jpg",
+    label: "Benzinga",
+    link: "https://www.benzinga.com/",
+  },
+  {
+    image: "./c/c-6.png",
+    label: "Apnews",
+    link: "https://apnews.com/",
+  },
+  {
+    image: "./c/c-7.jpg",
+    label: "Village Voice",
+    link: "https://www.villagevoice.com/",
+  },
+  {
+    image: "./c/c-8.png",
+    label: "Mashable",
+    link: "https://mashable.com/",
+  },
+  {
+    image: "./c/c-9.png",
+    label: "Ms Now",
+    link: "https://www.ms.now/",
+  },
+  {
+    image: "./c/c-10.jpg",
+    label: "Lawweekly",
+    link: "https://www.laweekly.com/",
+  },
+  {
+    image: "./c/c-11.jpg",
+    label: "Marie Claire",
+    link: "https://www.marieclaire.com/",
+  },
+  {
+    image: "./c/c-12.jpg",
+    label: "Lofficielusa",
+    link: "https://www.lofficielusa.com/",
+  },
+  {
+    image: "./c/c-13.jpg",
+    label: "FT",
+    link: "https://www.ft.com/",
+  },
+  {
+    image: "./c/c-14.webp",
+    label: "Vogue",
+    link: "https://www.vogue.com/",
+  },
+  {
+    image: "./c/c-15.png",
+    label: "Elle",
+    link: "https://www.elle.com/",
+  },
+  {
+    image: "./c/c-16.png",
+    label: "Internation Bussiness Times",
+    link: "https://www.ibtimes.com/could-cask-whisky-lift-investors-spirits-3679424",
+  },
+];
