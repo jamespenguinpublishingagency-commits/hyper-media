@@ -23,12 +23,24 @@ import OurProcess from "@/components/sections/process";
 export default function HomePage() {
   const techLogos = [
     // { src: "./company-white.png", title: "React", href: "https://react.dev" },
-    { src: "./billboard.png", title: "Billboard", href: "/" },
-    { src: "./loop1.png", title: "loop1", href: "/" },
-    { src: "./loop2.png", title: "loop1", href: "/" },
-    { src: "./loop3.png", title: "loop1", href: "/" },
-    { src: "./loop4.png", title: "Billboard", href: "/" },
-    { src: "./loop5.png", title: "Billboard", href: "/" },
+    {
+      src: "./billboard.png",
+      title: "Billboard",
+      href: "https://www.billboard.com/",
+    },
+    { src: "./loop1.png", title: "loop1", href: "https://www.maxim.com/" },
+    { src: "./loop2.png", title: "loop2", href: "https://www.forbes.com" },
+    {
+      src: "./loop3.png",
+      title: "loop3",
+      href: "https://www.hollywoodreporter.com/",
+    },
+    { src: "./loop4.png", title: "loop4", href: "https://www.fox.com/" },
+    {
+      src: "./loop5.png",
+      title: "loop5",
+      href: "https://www.laweekly.com/",
+    },
     // {
     //   node: <DiscAlbum size={60} />,
     //   title: "Next.js",

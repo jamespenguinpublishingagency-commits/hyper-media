@@ -149,7 +149,7 @@ const data = [
     link: "https://apnews.com/",
   },
   {
-    image: "./c/c-7.jpg",
+    image: "./c/c-7.png",
     label: "Village Voice",
     link: "https://www.villagevoice.com/",
   },
